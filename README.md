@@ -20,6 +20,17 @@ Palestrante: **Juliana Maria Lopes (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Microsoft Fabric, SQL Serer, Azure SQL, Databricks, Microsoft Azure, Machine Learning, Power BI, Data Analytics, RAG, Inteligência Artificial...**
 
+
+xxxxxxxxxxxxxxxxxxxxxxxxx
+
+_# Monitoramento e Rastreabilidade em Microservices com Azure Application Insights_
+
+Palestrante: **Lucas Massena (Microsoft MVP)**
+
+Tecnologias e tópicos abordados: **Microsoft Fabric, SQL Serer, Azure SQL, Databricks, Microsoft Azure, Machine Learning, Power BI, Data Analytics, RAG, Inteligência Artificial...**
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
 _# Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways_
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
