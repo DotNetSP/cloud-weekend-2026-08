@@ -28,28 +28,13 @@ Tecnologias e tópicos abordados: **Application Insights, Log Analytics, Azure M
 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
-_# Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways_
+_# Docker e Kubernetes: dicas e truques para descomplicar sua vida ao trabalhar com containers!_
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Segurança, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, Grok, OpenTelemetry, Grafana, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
-_# Agente de IA não é mágica... É um loop, e saiba tudo que você precisa colocar em volta dele!_
-
-Palestrante: **Milton Camara Gomes (Microsoft MVP)**
-
-Tecnologias e tópicos abordados: **Inteligência Artificial, Agentes de IA, Microsoft Foundry, LLMs, .NET, C#, Observabilidade, OpenTelemetry...**
-
-_# Painel: A IA escreve o código. Mas quem garante a qualidade e a segurança do software?_
-
-Participantes:
-- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
-- **Milton Camara Gomes (Microsoft MVP, MTAC)**
-- **Carlos Machel (Microsoft MVP)**
-- **Mayumi Shingaki (Microsoft MVP)**
-- **Eduardo Rezende**
-
-Tecnologias e tópicos abordados: **Inteligência Artificial, Engenharia de Software, Arquitetura de Software, GitHub Copilot, Claude, DevOps, Cloud Computing, Infra como Código, .NET, C#, ASP.NET Core, Java, Node.js, Python...**
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ---
 
