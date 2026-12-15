@@ -14,14 +14,11 @@ Número de participantes: **37 pessoas**
 
 Apresentações/talks que aconteceram durante o evento:
 
-Inteligência sobre Dados no Fabric: o papel dos Data Agents na era AI Centric
+_# Inteligência sobre Dados no Fabric: o papel dos Data Agents na era AI Centric_
 
+Palestrante: **Juliana Maria Lopes (Microsoft MVP)**
 
-_# Ninguém hackeou o sistema... Só subiram um documento... Prompt Injection, RAG, fraudes por documento e muito mais!_
-
-Palestrante: **Carlos Machel (Microsoft MVP)**
-
-Tecnologias e tópicos abordados: **Inteligência Artificial, MCP, LLMs, Agents, Prompt Engineering, Microsoft Foundry, .NET, C#, Microsoft Agent Framework, RAG, Cybersecurity...**
+Tecnologias e tópicos abordados: **Microsoft Fabric, SQL Serer, Azure SQL, Databricks, Microsoft Azure, Machine Learning, Power BI, Data Analytics, RAG, Inteligência Artificial...**
 
 _# Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways_
 
