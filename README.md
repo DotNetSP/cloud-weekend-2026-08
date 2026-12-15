@@ -26,15 +26,11 @@ Palestrante: **Lucas Massena (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Application Insights, Log Analytics, Azure Monitor, .NET, ASP.NET Core, C#, Azure Functions, OpenTelemetry, Microsoft Azure, Microsserviços, Engenharia de Software...**
 
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
 _# Docker e Kubernetes: dicas e truques para descomplicar sua vida ao trabalhar com containers!_
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
-Tecnologias e tópicos abordados: **Kubernetes, Docker, Containers, Linux, Azure Kubernetes Service, Grafana, Prometheus, OpenTelemetry, Azure DevOps, KEDA, MCP, Inteligência Artificial, Visual Studio Code, Microsoft Azure, Azure Managed Grafana, Azure Managed Prometheus, Cybersegurança, Trivy, Ataques de Supply Chain, Segurança, Docker MCP Catalog...**
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Tecnologias e tópicos abordados: **Kubernetes, Docker, Containers, Linux, Azure Kubernetes Service, Grafana, Prometheus, OpenTelemetry, Azure DevOps, KEDA, MCP, Inteligência Artificial, Visual Studio Code, Microsoft Azure, Azure Managed Grafana, Azure Managed Prometheus, Cybersegurança, Trivy, Ataques de Supply Chain, Segurança, Docker MCP Catalog, kind, k9s, kubectx, Kor...**
 
 ---
 
