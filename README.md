@@ -32,7 +32,7 @@ _# Docker e Kubernetes: dicas e truques para descomplicar sua vida ao trabalhar 
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
-Tecnologias e tópicos abordados: **Kubernetes, Docker, Containers, Linux, Azure Kubernetes Service, Grafana, Prometheus, OpenTelemetry, Azure DevOps, KEDA, MCP, Inteligência Artificial, Visual Studio Code, Microsoft Azure, Azure Managed Grafana, Azure Managed Prometheus kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk Inteligência Artificial, Segurança, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, Grok, OpenTelemetry, Grafana, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
+Tecnologias e tópicos abordados: **Kubernetes, Docker, Containers, Linux, Azure Kubernetes Service, Grafana, Prometheus, OpenTelemetry, Azure DevOps, KEDA, MCP, Inteligência Artificial, Visual Studio Code, Microsoft Azure, Azure Managed Grafana, Azure Managed Prometheus, Cybersegurança, Trivy, Ataques de Supply Chain, Segurança kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk Inteligência Artificial, Segurança, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, Grok, OpenTelemetry, Grafana, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
