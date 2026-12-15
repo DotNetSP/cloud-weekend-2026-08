@@ -10,7 +10,6 @@ Organizadores:
 
 Número de participantes: **37 pessoas**
 
-
 ---
 
 Apresentações/talks que aconteceram durante o evento:
@@ -48,3 +47,4 @@ Participantes:
 Tecnologias e tópicos abordados: **Inteligência Artificial, Engenharia de Software, Arquitetura de Software, GitHub Copilot, Claude, DevOps, Cloud Computing, Infra como Código, .NET, C#, ASP.NET Core, Java, Node.js, Python...**
 
 ---
+
