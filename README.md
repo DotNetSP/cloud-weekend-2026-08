@@ -1,4 +1,4 @@
-# cloud-weekend-2026-08
+# Cloud Weekend 2026: Nuvem, Containers, Azure, Intel. Artificial...
 Fotos e informações gerais sobre o evento "Cloud Weekend", realizado na cidade de São Paulo-SP.
 
 Data: **29/08/2026 (sábado)**
